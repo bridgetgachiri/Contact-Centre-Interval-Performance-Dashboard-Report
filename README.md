@@ -116,6 +116,10 @@ The combined view makes it easier to review contact demand, operational performa
 - Multi-worksheet data referencing
 - Operational reporting and workforce analysis
 
+## Supporting Documentation
+
+- [Calculation Logic](documentation/Calculation-Logic.md) – Explanation of the Excel formulas, metric definitions and hourly aggregation methodology.
+
 **Excel functions used:**
 
 | Function | Application |
@@ -127,6 +131,7 @@ The combined view makes it easier to review contact demand, operational performa
 | COUNTIFS | Counts records meeting multiple criteria |
 | IF | Applies conditional reporting logic |
 | SUMPRODUCT | Supports interval-based aggregation and conditional calculations |
+
 
 ## 6. Reporting Logic & Business Calculations
 
