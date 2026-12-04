@@ -22,7 +22,7 @@ The portfolio version uses regenerated, synthetic data to demonstrate the report
 
 ## Access the Project
 
-**[View the Excel Dashboard Workbook](https://1drv.ms/x/c/81618CF7E005D48B/IQAy69Q8f32sRpLSoAZVDgCtAQX-MimJJbmowp39CNcJzho?e=jmFUGL)**
+**[View the Excel Dashboard Workbook](https://1drv.ms/x/c/81618CF7E005D48B/IQAy69Q8f32sRpLSoAZVDgCtAQX-MimJJbmowp39CNcJzho?e=62zKI6)**
 
 The workbook contains three language-specific reporting dashboards (PH, MY and SG), together with supporting source-data worksheets and Excel calculations.
 
