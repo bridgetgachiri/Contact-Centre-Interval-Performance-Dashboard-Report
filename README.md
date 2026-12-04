@@ -9,7 +9,6 @@ The reporting approach was informed by an operational challenge encountered whil
 
 To address this challenge, I developed a formula-driven reporting framework that brings together contact volumes, forecast data, service-level performance and workforce requirements into a consolidated hourly dashboard.
 
-**[View the Excel Dashboard Workbook]([PASTE-YOUR-ONEDRIVE-SHARING-LINK-HERE](https://1drv.ms/x/c/81618CF7E005D48B/IQAy69Q8f32sRpLSoAZVDgCtAQX-MimJJbmowp39CNcJzho?e=jmFUGL))**
 
 The workbook contains three language-specific reporting views:
 
@@ -20,6 +19,14 @@ The workbook contains three language-specific reporting views:
 Each dashboard follows the same reporting structure, with formulas referencing the relevant language-specific data.
 
 The portfolio version uses regenerated, synthetic data to demonstrate the reporting methodology while protecting confidential client and customer information.
+
+## Access the Project
+
+**[View the Excel Dashboard Workbook](https://1drv.ms/x/c/81618CF7E005D48B/IQAy69Q8f32sRpLSoAZVDgCtAQX-MimJJbmowp39CNcJzho?e=jmFUGL)**
+
+The workbook contains three language-specific reporting dashboards (PH, MY and SG), together with supporting source-data worksheets and Excel calculations.
+
+The portfolio version uses synthetic data and is shared for demonstration purposes.
 
 ## 2. Business Problem
 
