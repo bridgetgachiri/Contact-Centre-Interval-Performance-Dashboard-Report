@@ -147,13 +147,16 @@ This approach helps preserve the meaning of the underlying operational metrics.
 The workbook contains three reporting views built around the same dashboard structure.
 
 ### Philippines (PH)
-<!-- Insert PH dashboard screenshot here -->
+
+![Philippines Dashboard](images/PH-Dashboard.png)
 
 ### Malaysia (MY)
-<!-- Insert MY dashboard screenshot here -->
+
+![Malaysia Dashboard](images/MY-Dashboard.png)
 
 ### Singapore (SG)
-<!-- Insert SG dashboard screenshot here -->
+
+![Singapore Dashboard](images/SG-Dashboard.png)
 
 ## 8. Operational Value & Business Interpretation
 
