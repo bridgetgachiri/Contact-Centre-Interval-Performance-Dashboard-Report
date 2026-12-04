@@ -9,6 +9,8 @@ The reporting approach was informed by an operational challenge encountered whil
 
 To address this challenge, I developed a formula-driven reporting framework that brings together contact volumes, forecast data, service-level performance and workforce requirements into a consolidated hourly dashboard.
 
+**[View the Excel Dashboard Workbook]([PASTE-YOUR-ONEDRIVE-SHARING-LINK-HERE](https://1drv.ms/x/c/81618CF7E005D48B/IQAy69Q8f32sRpLSoAZVDgCtAQX-MimJJbmowp39CNcJzho?e=jmFUGL))**
+
 The workbook contains three language-specific reporting views:
 
 - Philippines (PH)
