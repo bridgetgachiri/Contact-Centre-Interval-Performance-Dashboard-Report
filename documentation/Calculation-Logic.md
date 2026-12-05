@@ -11,9 +11,9 @@ The solution uses Excel formulas to retrieve, filter, aggregate and calculate op
 
 The same calculation methodology is applied across the three language-specific dashboards:
 
-- Philippines (PH)
-- Malaysia (MY)
-- Singapore (SG)
+-French 
+-English
+-Swahili
 
 The formulas use the relevant language criteria when retrieving and aggregating data for each reporting view.
 
@@ -296,7 +296,7 @@ When the selected date changes, the formulas retrieve the corresponding informat
 
 The language-specific reporting views use the same calculation methodology while applying the appropriate language criteria.
 
-This structure supports consistent reporting across PH, MY and SG.
+This structure supports consistent reporting across French, English and Swahili.
 
 ---
 
@@ -326,23 +326,6 @@ These examples demonstrate how the dashboard connects performance reporting with
 
 ---
 
-## 9. Data Integrity and Validation
-
-The calculations are designed to use the appropriate source data and aggregation method for each metric.
-
-Validation should include:
-
-- Confirming that the selected reporting date retrieves the correct source data.
-- Checking that PH, MY and SG dashboards apply the correct language criteria.
-- Reconciling hourly forecast values against their two source intervals.
-- Reconciling offered contact volumes against the underlying contact records.
-- Checking AHT against the filtered contact records.
-- Confirming that service-level calculations use the correct numerator and offered-contact denominator.
-- Comparing hourly headcount requirements with the corresponding half-hour source values.
-
-These checks help establish confidence in the reporting output and reduce the risk of misleading operational conclusions.
-
----
 
 ## 10. Conclusion
 
