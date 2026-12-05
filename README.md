@@ -18,7 +18,7 @@ The workbook contains three language-specific reporting views:
 
 Each dashboard follows the same reporting structure, with formulas referencing the relevant language-specific data.
 
-The portfolio version uses regenerated, synthetic data to demonstrate the reporting methodology while protecting confidential client and customer information.
+The portfolio version uses regenerated, synthetic data to demonstrate the reporting methodology.
 
 ## Access the Project
 
