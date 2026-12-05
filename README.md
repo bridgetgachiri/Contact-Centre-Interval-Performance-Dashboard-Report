@@ -12,9 +12,9 @@ To address this challenge, I developed a formula-driven reporting framework that
 
 The workbook contains three language-specific reporting views:
 
-- Philippines (PH)
-- Malaysia (MY)
-- Singapore (SG)
+- French
+- Swahili
+- English
 
 Each dashboard follows the same reporting structure, with formulas referencing the relevant language-specific data.
 
@@ -22,9 +22,9 @@ The portfolio version uses regenerated, synthetic data to demonstrate the report
 
 ## Access the Project
 
-**[View the Excel Dashboard Workbook](https://1drv.ms/x/c/81618CF7E005D48B/IQAy69Q8f32sRpLSoAZVDgCtAQX-MimJJbmowp39CNcJzho?e=62zKI6)**
+**[View the Excel Dashboard Workbook](https://1drv.ms/x/c/81618CF7E005D48B/IQDVa_5jSGWPQ5jzPnDUceKuAUCtSDFmquM3NmjNorEEB4s?e=Ocmgzs)**
 
-The workbook contains three language-specific reporting dashboards (PH, MY and SG), together with supporting source-data worksheets and Excel calculations.
+The workbook contains three language-specific reporting dashboards, together with supporting source-data worksheets and Excel calculations.
 
 The portfolio version uses synthetic data and is shared for demonstration purposes.
 
@@ -38,7 +38,7 @@ The key challenges addressed by this project included:
 - **Limited performance visibility:** Individual KPI results did not always provide enough context to explain why service levels were missed.
 - **Staffing visibility:** Comparing required headcount against scheduled and present agents was necessary to identify potential coverage gaps.
 - **Different reporting intervals:** Source information was recorded in 30-minute intervals, while operational reporting required an hourly view.
-- **Multi-language reporting:** PH, MY and SG operations required separate reporting views while maintaining a consistent reporting structure.
+- **Multi-language reporting:** French, English and Swahili operations required separate reporting views while maintaining a consistent reporting structure.
 
 The objective was to move beyond reporting what happened and make it easier to understand the operational factors influencing performance.
 
@@ -72,7 +72,7 @@ This structure allows the dashboard to retrieve and calculate the relevant infor
 
 ### 4.2 Three Language-Specific Dashboards
 
-The workbook contains separate reporting views for PH, MY and SG.
+The workbook contains separate reporting views for French, English and Swahili
 
 Although each dashboard uses the same layout and calculation methodology, the formulas reference the relevant language when retrieving and aggregating data.
 
@@ -160,17 +160,17 @@ This approach helps preserve the meaning of the underlying operational metrics.
 
 The workbook contains three reporting views built around the same dashboard structure.
 
-### Philippines (PH)
+### Swahili
 
-![Philippines Dashboard](images/PH-Dashboard.png)
+![Swahili Dashboard](images/Swahili.png)
 
-### Malaysia (MY)
+### 
 
-![Malaysia Dashboard](images/MY-Dashboard.png)
+![French Dashboard](images/French.png)
 
-### Singapore (SG)
+### English
 
-![Singapore Dashboard](images/SG-Dashboard.png)
+![English Dashboard](images/English.png)
 
 ## 8. Operational Value & Business Interpretation
 
