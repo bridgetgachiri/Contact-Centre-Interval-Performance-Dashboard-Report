@@ -200,7 +200,7 @@ The overall value of the solution is its ability to bring separate operational i
 
 | File / Folder | Description |
 |---|---|
-| Excel Dashboard Workbook | Formula-driven reporting solution containing the PH, MY and SG dashboards and supporting source worksheets |
+| Excel Dashboard Workbook | Formula-driven reporting solution containing the French, English and Swahili dashboards and supporting source worksheets |
 | Dashboard Screenshots | Visual previews of the three language-specific reporting views |
 
 ## 10. Key Takeaway
